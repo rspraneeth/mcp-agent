@@ -3,7 +3,7 @@ import ollama
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
-MODEL = "qwen2.5:7b"  # swap to "qwen2.5:7b" once it's pulled
+MODEL = "qwen2.5:7b"
 
 server_params = StdioServerParameters(
     command="python",
